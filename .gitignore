@@ -1,0 +1,30 @@
+# Secrets and environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Local databases and document binaries
+*.sqlite
+*.sqlite3
+*.db
+storage/
+documents/
+*.pdf
+
+# Build and editor output
+dist/
+build/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
